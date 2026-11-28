@@ -1,0 +1,9 @@
+{
+  "name": "junk-or-gem",
+  "version": "0.0.4",
+  "private": true,
+  "description": "Take a picture of your stuff and find out if it's junk or worth selling.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

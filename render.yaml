@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: junk-or-gem
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: MODEL
+        value: claude-sonnet-5-5
+      - key: DAILY_LIMIT
+        value: "150"
+      - key: PER_PERSON_DAILY
+        value: "40"
